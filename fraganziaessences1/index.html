@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FraganziaEssences - Tienda</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Loader con barra -->
+  <div id="loader">
+    <div class="loader-bg"></div>
+    <div class="loader-inner">
+      <img src="images/logo.jpeg" class="loader-logo" alt="logo">
+      <h1>FraganziaEssences</h1>
+      <p class="loader-phrase">FraganziaEssences — La esencia de la elegancia</p>
+      <div class="loader-bar"><div id="loader-progress" class="loader-progress"></div></div>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="brand">
+      <img src="images/logo.jpeg" alt="logo" class="brand-logo">
+      <div class="brand-text">
+        <div class="brand-name">FraganziaEssences</div>
+        <div class="brand-tag">La esencia de la elegancia</div>
+      </div>
+    </div>
+
+    <nav class="main-nav" role="navigation">
+      <button class="nav-btn active" data-cat="Hombres">Hombres</button>
+      <button class="nav-btn" data-cat="Mujeres">Mujeres</button>
+      <button class="nav-btn" data-cat="arabes">Árabes</button>
+    </nav>
+
+    <div class="actions">
+      <input id="search" class="search" placeholder="Buscar perfume, marca...">
+      <button id="admin-toggle" title="Modo admin (editar precios)">🔒</button>
+      <button id="cart-open" class="cart-btn">🛒 <span id="cart-count">0</span></button>
+    </div>
+  </header>
+
+  <section class="filters">
+    <label>Marca
+      <select id="brand-filter">
+      <option value="all">Todas</option>
+      <option value=""> ADOLFO DOMINGUEZ</option>
+      <option value="ARAMIS">ARAMIS</option>
+      
+    </select>
+    </label>
+    <label>Tipo
+      <select id="type-filter">
+        <option value="all">Todas</option>
+        <option value="Original">Original</option>
+        <option value="Tester">Tester</option>
+        <option value="Por Mayor">Por Mayor</option>
+      </select>
+    </label>
+  </section>
+
+  <main id="content" class="content">
+    <h2 id="category-title">Mujeres</h2>
+    <section id="catalog" class="catalog"></section>
+  </main>
+
+  <aside id="cart-drawer" class="cart-drawer">
+    <div class="cart-header">
+      <h3>Tu pedido</h3><button id="cart-close" class="icon-btn">✕</button>
+    </div>
+    <ul id="cart-items" class="cart-items"></ul>
+    <div class="cart-summary">
+      <div class="cart-totals">
+        <div>Total ARS: <strong id="total-ars">$0</strong></div>
+        <div>Total USD: <strong id="total-usd">U$D 0</strong></div>
+      </div>
+      <a id="whatsapp-send" class="btn whatsapp disabled" target="_blank" rel="noopener">Enviar pedido por WhatsApp</a>
+    </div>
+  </aside>
+  <div id="overlay" class="overlay"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
